@@ -8,7 +8,7 @@ Input arguments:
 * `overshield`: a float that tells the calculator how much overshield the opposing guardian has
 
 Output data:
-* Returns an array of structs called `ResillienceSummary`
+* Returns an array of 11 structs called `ResillienceSummary` (one for each resillience value)
 * Each `ResillienceSummary` has 3 fields `value`, `body_ttk` and `optimal_ttk`
 * `value`: The resilience value this summary is referencing
 * `body_ttk`: Contains two fields, `bodyshots` as an int for how many shots it took to kill and `time_taken` for the actuall ttk
