@@ -14,3 +14,6 @@ Output fields:
 * `total_damage`: sometimes a more insightful metric for boss damage than dps and is just the sum of all dmg
 * `total_time`: how long it took to empty reserves
 * `total_shots`: the amount of *ammo* fired, weapons like fusions only increment this number by 1
+
+Backend:
+Every shot all buffs are re-evaluated as would be done in game. depending on how some perks are setup they can add more damage events to the `time_damage_data` and iif a weapon has a delayed explosion that will also split the event to account for the proper timings.
